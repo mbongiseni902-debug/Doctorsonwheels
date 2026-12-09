@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dow-v4';
+const CACHE_NAME = 'dow-v17';
 const STATIC_ASSETS = [
     '/',
     '/index.html',
