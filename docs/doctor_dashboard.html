@@ -161,6 +161,7 @@
                 <div class="nav-label">Practice Management</div>
                 <div class="nav-item" data-target="appointments"><i class="fas fa-user-clock"></i> Consultations</div>
                 <div class="nav-item" data-target="patients"><i class="fas fa-id-card"></i> Registry</div>
+                <div class="nav-item" data-target="cabinet"><i class="fas fa-briefcase"></i> Cabinet</div>
                 
                 <div class="nav-label">Medical Tools</div>
                 <div class="nav-item" data-target="ai-tools"><i class="fas fa-wand-sparkles"></i> AI Scribe</div>
@@ -253,7 +254,7 @@
                 </section>
 
                 <!-- MORE VIEWS -->
-                <section id="view-patients" class="hidden"><div class="page-title"><h2>Patient Registry</h2></div><div class="em-card"><table class="em-table"><thead><tr><th>Name</th><th>Email</th><th>Last Visit</th></tr></thead><tbody id="patientsBody"></tbody></table></div><iframe src="doctor_cabinet.html" style="width:100%;height:400px;border:none;margin-top:20px"></iframe></section>
+                <section id="view-patients" class="hidden"><div class="page-title"><h2>Patient Registry</h2></div><div class="em-card"><table class="em-table"><thead><tr><th>Name</th><th>Email</th><th>Last Visit</th></tr></thead><tbody id="patientsBody"></tbody></table></div></section><section id="view-cabinet" class="hidden"><div class="page-title"><h2>Cabinet</h2></div><iframe src="doctor_cabinet.html" style="width:100%;height:500px;border:none"></iframe></section>
                 <section id="view-pricing" class="hidden"><div class="page-title"><h2>Billing Structure</h2></div><div class="em-card"><div class="card-body" id="pricingBody"></div></div></section>
                 
                 <!-- VIEW: CREATE NOTES & LETTERS -->
@@ -1352,6 +1353,7 @@
             document.querySelector(`[data-target="${t}"]`)?.classList.add('active');
             if (t === 'scripts') loadScripts();
             if (t === 'patients') loadPatients();
+            if (t === 'cabinet') { /* iframe loads itself */ }
             if (t === 'make-notes') populatePatientDropdown();
             if (t === 'records') loadSavedDocs('');
             if (window.innerWidth <= 768) closeMobileMenu();
